@@ -1,0 +1,91 @@
+Sn,Companies Name,Area,Location,Career Link,Status,Rating,Packages,HR email,Role,WFH/WFO,YOE,Applied Date,Resume Version,Bond,Follow-Up 1,Follow-Up 2,Follow-Up 3
+1,Google,Hinjewadi,Pune,https://careers.google.com,Applied,5,6-10 LPA,recruiting@google.com,Data Analyst,WFO,1,01-01-2026,V1,No,Yes,Yes,No
+2,Infosys,Hinjewadi,Pune,https://www.infosys.com/careers,Pending,6,6-10 LPA,careers@infosys.com,Data Science,Hybrid,2,02-01-2026,V2,No,No,No,No
+3,TCS,Hinjewadi,Pune,https://www.tcs.com/careers,Applied,7,6-10 LPA,careers@tcs.com,ML,WFO,3,03-01-2026,V3,No,Yes,No,No
+4,Accenture,Magarpatta,Pune,https://www.accenture.com/in-en/careers,Pending,8,6-10 LPA,careers.india@accenture.com,AI,Hybrid,4,04-01-2026,V2,No,No,Yes,No
+5,Deloitte,Kharadi,Pune,https://www2.deloitte.com/in/en/careers.html,Applied,9,6-10 LPA,indiacareers@deloitte.com,Data Analyst,WFO,5,05-01-2026,V1,No,Yes,No,No
+6,Cognizant,Kharadi,Pune,https://careers.cognizant.com,Pending,10,6-10 LPA,careers@cognizant.com,Data Science,Hybrid,1,06-01-2026,V2,No,No,No,No
+7,Wipro,Hinjewadi,Pune,https://careers.wipro.com,Applied,5,6-10 LPA,careers@wipro.com,ML,WFO,2,07-01-2026,V1,No,Yes,Yes,No
+8,Capgemini,Talawade,Pune,https://www.capgemini.com/in-en/careers,Pending,6,6-10 LPA,india.careers@capgemini.com,AI,Hybrid,3,08-01-2026,V3,No,No,No,No
+9,IBM,Yerwada,Pune,https://www.ibm.com/careers,Applied,7,6-10 LPA,india.recruit@ibm.com,Data Analyst,WFO,4,09-01-2026,V3,No,Yes,No,No
+10,Tech Mahindra,Viman Nagar,Pune,https://careers.techmahindra.com,Pending,8,6-10 LPA,careers@techmahindra.com,Data Science,Hybrid,5,10-01-2026,V2,No,No,Yes,No
+11,Google,Hinjewadi,Pune,https://careers.google.com,Applied,9,6-10 LPA,recruiting@google.com,ML,WFO,1,11-01-2026,V1,No,Yes,No,No
+12,Infosys,Hinjewadi,Pune,https://www.infosys.com/careers,Pending,10,6-10 LPA,careers@infosys.com,AI,Hybrid,2,12-01-2026,V2,No,No,No,No
+13,TCS,Hinjewadi,Pune,https://www.tcs.com/careers,Applied,5,6-10 LPA,careers@tcs.com,Data Analyst,WFO,3,13-01-2026,V1,No,Yes,Yes,No
+14,Accenture,Magarpatta,Pune,https://www.accenture.com/in-en/careers,Pending,6,6-10 LPA,careers.india@accenture.com,Data Science,Hybrid,4,14-01-2026,V3,No,No,No,No
+15,Deloitte,Kharadi,Pune,https://www2.deloitte.com/in/en/careers.html,Applied,7,6-10 LPA,indiacareers@deloitte.com,ML,WFO,5,15-01-2026,V1,No,Yes,No,No
+16,Cognizant,Kharadi,Pune,https://careers.cognizant.com,Pending,8,6-10 LPA,careers@cognizant.com,AI,Hybrid,1,16-01-2026,V2,No,No,Yes,No
+17,Wipro,Hinjewadi,Pune,https://careers.wipro.com,Applied,9,6-10 LPA,careers@wipro.com,Data Analyst,WFO,2,17-01-2026,V1,No,Yes,No,No
+18,Capgemini,Talawade,Pune,https://www.capgemini.com/in-en/careers,Pending,10,6-10 LPA,india.careers@capgemini.com,Data Science,Hybrid,3,18-01-2026,V3,No,No,No,No
+19,IBM,Yerwada,Pune,https://www.ibm.com/careers,Applied,5,6-10 LPA,india.recruit@ibm.com,ML,WFO,4,19-01-2026,V1,No,Yes,Yes,No
+20,Tech Mahindra,Viman Nagar,Pune,https://careers.techmahindra.com,Pending,6,6-10 LPA,careers@techmahindra.com,AI,Hybrid,5,20-01-2026,V2,No,No,No,No
+21,Google,Hinjewadi,Pune,https://careers.google.com,Applied,7,6-10 LPA,recruiting@google.com,Data Analyst,WFO,1,02-01-2026,V1,No,Yes,No,No
+22,Infosys,Hinjewadi,Pune,https://www.infosys.com/careers,Pending,8,6-10 LPA,careers@infosys.com,Data Science,Hybrid,2,12-01-2026,V2,No,No,Yes,No
+23,TCS,Hinjewadi,Pune,https://www.tcs.com/careers,Applied,9,6-10 LPA,careers@tcs.com,ML,WFO,3,23-01-2026,V3,No,Yes,No,No
+24,Accenture,Magarpatta,Pune,https://www.accenture.com/in-en/careers,Pending,10,6-10 LPA,careers.india@accenture.com,AI,Hybrid,4,24-01-2026,V2,No,No,No,No
+25,Deloitte,Kharadi,Pune,https://www2.deloitte.com/in/en/careers.html,Applied,5,6-10 LPA,indiacareers@deloitte.com,Data Analyst,WFO,5,25-01-2026,V1,No,Yes,Yes,No
+26,Cognizant,Kharadi,Pune,https://careers.cognizant.com,Pending,6,6-10 LPA,careers@cognizant.com,Data Science,Hybrid,1,26-01-2026,V2,No,No,No,No
+27,Wipro,Hinjewadi,Pune,https://careers.wipro.com,Applied,7,6-10 LPA,careers@wipro.com,ML,WFO,2,27-01-2026,V1,No,Yes,No,No
+28,Capgemini,Talawade,Pune,https://www.capgemini.com/in-en/careers,Pending,8,6-10 LPA,india.careers@capgemini.com,AI,Hybrid,3,28-01-2026,V2,No,No,Yes,No
+29,IBM,Yerwada,Pune,https://www.ibm.com/careers,Applied,9,6-10 LPA,india.recruit@ibm.com,Data Analyst,WFO,4,01-01-2026,V1,No,Yes,No,No
+30,Tech Mahindra,Viman Nagar,Pune,https://careers.techmahindra.com,Pending,10,6-10 LPA,careers@techmahindra.com,Data Science,Hybrid,5,02-01-2026,V2,No,No,No,No
+31,Google,Hinjewadi,Pune,https://careers.google.com,Applied,5,6-10 LPA,recruiting@google.com,ML,WFO,1,03-01-2026,V1,No,Yes,Yes,No
+32,Infosys,Hinjewadi,Pune,https://www.infosys.com/careers,Pending,6,6-10 LPA,careers@infosys.com,AI,Hybrid,2,04-01-2026,V2,No,No,No,No
+33,TCS,Hinjewadi,Pune,https://www.tcs.com/careers,Applied,7,6-10 LPA,careers@tcs.com,Data Analyst,WFO,3,05-01-2026,V1,No,Yes,No,No
+34,Accenture,Magarpatta,Pune,https://www.accenture.com/in-en/careers,Pending,8,6-10 LPA,careers.india@accenture.com,Data Science,Hybrid,4,06-01-2026,V2,No,No,Yes,No
+35,Deloitte,Kharadi,Pune,https://www2.deloitte.com/in/en/careers.html,Applied,9,6-10 LPA,indiacareers@deloitte.com,ML,WFO,5,07-01-2026,V1,No,Yes,No,No
+36,Cognizant,Kharadi,Pune,https://careers.cognizant.com,Pending,10,6-10 LPA,careers@cognizant.com,AI,Hybrid,1,08-01-2026,V2,No,No,No,No
+37,Wipro,Hinjewadi,Pune,https://careers.wipro.com,Applied,5,6-10 LPA,careers@wipro.com,Data Analyst,WFO,2,09-01-2026,V1,No,Yes,Yes,No
+38,Capgemini,Talawade,Pune,https://www.capgemini.com/in-en/careers,Pending,6,6-10 LPA,india.careers@capgemini.com,Data Science,Hybrid,3,10-01-2026,V2,No,No,No,No
+39,IBM,Yerwada,Pune,https://www.ibm.com/careers,Applied,7,6-10 LPA,india.recruit@ibm.com,ML,WFO,4,11-01-2026,V1,No,Yes,No,No
+40,Tech Mahindra,Viman Nagar,Pune,https://careers.techmahindra.com,Pending,8,6-10 LPA,careers@techmahindra.com,AI,Hybrid,5,12-01-2026,V2,No,No,Yes,No
+41,Google,Hinjewadi,Pune,https://careers.google.com,Applied,9,6-10 LPA,recruiting@google.com,Data Analyst,WFO,1,13-01-2026,V1,No,Yes,No,No
+42,Infosys,Hinjewadi,Pune,https://www.infosys.com/careers,Pending,10,6-10 LPA,careers@infosys.com,Data Science,Hybrid,2,14-01-2026,V2,No,No,No,No
+43,TCS,Hinjewadi,Pune,https://www.tcs.com/careers,Applied,5,6-10 LPA,careers@tcs.com,ML,WFO,3,15-01-2026,V1,No,Yes,Yes,No
+44,Accenture,Magarpatta,Pune,https://www.accenture.com/in-en/careers,Pending,6,6-10 LPA,careers.india@accenture.com,AI,Hybrid,4,16-01-2026,V2,No,No,No,No
+45,Deloitte,Kharadi,Pune,https://www2.deloitte.com/in/en/careers.html,Applied,7,6-10 LPA,indiacareers@deloitte.com,Data Analyst,WFO,5,17-01-2026,V1,No,Yes,No,No
+46,Cognizant,Kharadi,Pune,https://careers.cognizant.com,Pending,8,6-10 LPA,careers@cognizant.com,Data Science,Hybrid,1,18-01-2026,V2,No,No,Yes,No
+47,Wipro,Hinjewadi,Pune,https://careers.wipro.com,Applied,9,6-10 LPA,careers@wipro.com,ML,WFO,2,19-01-2026,V1,No,Yes,No,No
+48,Capgemini,Talawade,Pune,https://www.capgemini.com/in-en/careers,Pending,10,6-10 LPA,india.careers@capgemini.com,AI,Hybrid,3,20-01-2026,V2,No,No,No,No
+49,IBM,Yerwada,Pune,https://www.ibm.com/careers,Applied,5,6-10 LPA,india.recruit@ibm.com,Data Analyst,WFO,4,21-01-2026,V1,No,Yes,Yes,No
+50,Tech Mahindra,Viman Nagar,Pune,https://careers.techmahindra.com,Pending,6,6-10 LPA,careers@techmahindra.com,Data Science,Hybrid,5,22-01-2026,V2,No,No,No,No
+51,Google,Kothaguda,Hyderabad,https://careers.google.com,Applied,10,8-10 LPA,recruiting@google.com,Data Analyst,WFO,3,01-01-2026,V1,No,Yes,Yes,No
+52,Infosys,Manikonda,Hyderabad,https://www.infosys.com/careers,Pending,5,6-8 LPA,careers@infosys.com,Data Science,Hybrid,2,01-01-2026,V1,No,No,Yes,No
+53,TCS,Gachibowli,Hyderabad,https://www.tcs.com/careers,Applied,6,5-7 LPA,careers@tcs.com,Data Analyst,WFO,2,02-01-2026,V1,No,Yes,Yes,Yes
+54,Accenture,Nanakramguda,Hyderabad,https://www.accenture.com/in-en/careers,Applied,7,7-10 LPA,careers.india@accenture.com,Data Science,Hybrid,3,02-01-2026,V2,No,No,No,No
+55,Deloitte,HITEC City,Hyderabad,https://www2.deloitte.com/in/en/careers.html,Pending,8,10-14 LPA,indiacareers@deloitte.com,AI,Hybrid,4,03-01-2026,V2,No,Yes,No,Yes
+56,Cognizant,Madhapur,Hyderabad,https://careers.cognizant.com,Applied,6,6-9 LPA,careers@cognizant.com,ML,WFO,3,03-01-2026,V1,No,Yes,Yes,No
+57,Wipro,Gopanpally,Hyderabad,https://careers.wipro.com,Applied,5,5-7 LPA,careers@wipro.com,AI,Hybrid,2,04-01-2026,V1,No,No,Yes,No
+58,Capgemini,Financial District,Hyderabad,https://www.capgemini.com/in-en/careers,Pending,6,6-8 LPA,india.careers@capgemini.com,ML,WFO,2,04-01-2026,V1,No,Yes,No,Yes
+59,Amazon,Nanakramguda,Hyderabad,https://www.amazon.jobs,Applied,9,10-12 LPA,in-careers@amazon.com,Data Science,WFO,4,05-01-2026,V2,No,No,No,No
+60,Tech Mahindra,HITEC City,Hyderabad,https://careers.techmahindra.com,Pending,6,6-9 LPA,careers@techmahindra.com,ML,Hybrid,3,05-01-2026,V1,No,Yes,No,No
+61,Google,BKC,Mumbai,https://careers.google.com,Applied,10,12-15 LPA,recruiting@google.com,Data Analyst,Hybrid,3,06-01-2026,V1,No,Yes,No,No
+62,Amazon,Powai,Mumbai,https://www.amazon.jobs,Applied,9,12-16 LPA,in-careers@amazon.com,Data Science,WFO,4,06-01-2026,V2,No,No,No,No
+63,TCS,Andheri East,Mumbai,https://www.tcs.com/careers,Applied,6,5-7 LPA,careers@tcs.com,Data Analyst,WFO,2,07-01-2026,V1,No,Yes,Yes,No
+64,Infosys,Airoli,Mumbai,https://www.infosys.com/careers,Pending,5,6-8 LPA,careers@infosys.com,Data Science,Hybrid,2,07-01-2026,V1,No,No,Yes,No
+65,Accenture,Lower Parel,Mumbai,https://www.accenture.com/in-en/careers,Applied,7,8-10 LPA,careers.india@accenture.com,Data Science,Hybrid,3,08-01-2026,V2,No,No,No,No
+66,Deloitte,Lower Parel,Mumbai,https://www2.deloitte.com/in/en/careers.html,Pending,8,10-14 LPA,indiacareers@deloitte.com,AI,Hybrid,4,08-01-2026,V2,No,Yes,No,Yes
+67,Wipro,Airoli,Mumbai,https://careers.wipro.com,Applied,5,5-7 LPA,careers@wipro.com,AI,Hybrid,2,09-01-2026,V1,No,No,Yes,No
+68,Capgemini,Andheri West,Mumbai,https://www.capgemini.com/in-en/careers,Pending,6,6-8 LPA,india.careers@capgemini.com,ML,WFO,2,09-01-2026,V1,No,Yes,No,Yes
+69,Tech Mahindra,Vikhroli,Mumbai,https://careers.techmahindra.com,Pending,6,6-9 LPA,careers@techmahindra.com,ML,Hybrid,3,10-01-2026,V1,No,Yes,No,No
+70,IBM,Powai,Mumbai,https://www.ibm.com/careers,Applied,7,8-12 LPA,india.recruit@ibm.com,AI,Hybrid,3,10-01-2026,V2,No,No,Yes,No
+71,Google,Bellandur,Bangalore,https://careers.google.com,Applied,10,12-16 LPA,recruiting@google.com,Data Analyst,Hybrid,3,11-01-2026,V1,No,Yes,No,No
+72,Amazon,Whitefield,Bangalore,https://www.amazon.jobs,Applied,9,12-18 LPA,in-careers@amazon.com,Data Science,WFO,4,11-01-2026,V2,No,No,No,No
+73,Infosys,Electronic City,Bangalore,https://www.infosys.com/careers,Pending,6,6-9 LPA,careers@infosys.com,Data Science,Hybrid,2,12-01-2026,V1,No,Yes,No,No
+74,TCS,Whitefield,Bangalore,https://www.tcs.com/careers,Applied,6,5-8 LPA,careers@tcs.com,Data Analyst,WFO,2,12-01-2026,V1,No,Yes,Yes,No
+75,Accenture,Bellandur,Bangalore,https://www.accenture.com/in-en/careers,Applied,7,8-11 LPA,careers.india@accenture.com,Data Science,Hybrid,3,13-01-2026,V2,No,No,No,No
+76,Deloitte,MG Road,Bangalore,https://www2.deloitte.com/in/en/careers.html,Pending,8,10-15 LPA,indiacareers@deloitte.com,AI,Hybrid,4,13-01-2026,V2,No,Yes,No,Yes
+77,Wipro,Sarjapur,Bangalore,https://careers.wipro.com,Applied,5,5-7 LPA,careers@wipro.com,AI,Hybrid,2,14-01-2026,V1,No,No,Yes,No
+78,Capgemini,Whitefield,Bangalore,https://www.capgemini.com/in-en/careers,Pending,6,6-8 LPA,india.careers@capgemini.com,ML,WFO,2,14-01-2026,V1,No,Yes,No,Yes
+79,IBM,Manyata Tech Park,Bangalore,https://www.ibm.com/careers,Applied,7,8-12 LPA,india.recruit@ibm.com,AI,Hybrid,3,15-01-2026,V2,No,No,Yes,No
+80,Tech Mahindra,Electronic City,Bangalore,https://careers.techmahindra.com,Pending,6,6-9 LPA,careers@techmahindra.com,ML,Hybrid,3,15-01-2026,V1,No,Yes,No,No
+81,Oracle,Hebbal,Bangalore,https://www.oracle.com/careers,Applied,8,10-14 LPA,india-careers@oracle.com,Data Engineer,Hybrid,4,16-01-2026,V2,No,Yes,No,No
+82,Flipkart,Koramangala,Bangalore,https://www.flipkartcareers.com,Applied,7,9-13 LPA,careers@flipkart.com,Data Analyst,Hybrid,3,06-01-2026,V1,No,No,Yes,No
+83,SAP,Whitefield,Bangalore,https://jobs.sap.com,Pending,8,12-18 LPA,careers@sap.com,ML,Hybrid,4,07-01-2026,V2,No,Yes,No,Yes
+84,Intel,Yelahanka,Bangalore,https://jobs.intel.com,Applied,9,14-20 LPA,india.recruit@intel.com,AI,WFO,5,11-01-2026,V2,No,No,No,No
+85,Microsoft,Bellandur,Bangalore,https://careers.microsoft.com,Applied,10,15-22 LPA,careers@microsoft.com,Data Science,Hybrid,5,01-01-2026,V2,No,Yes,No,No
+86,Cisco,Whitefield,Bangalore,https://jobs.cisco.com,Pending,8,12-16 LPA,careers@cisco.com,ML,Hybrid,4,04-01-2026,V1,No,No,Yes,No
+87,HCL,KR Puram,Bangalore,https://www.hcltech.com/careers,Applied,6,6-9 LPA,careers@hcl.com,Data Analyst,WFO,3,01-01-2026,V1,No,Yes,No,No
+88,LTIMindtree,Hebbal,Bangalore,https://www.ltimindtree.com/careers,Pending,6,6-8 LPA,careers@ltimindtree.com,ML,Hybrid,3,01-01-2026,V1,No,Yes,No,Yes
+89,Bosch,Electronic City,Bangalore,https://www.bosch.in/careers,Applied,7,8-12 LPA,careers@in.bosch.com,AI,WFO,4,02-01-2026,V2,No,No,Yes,No
+90,Paytm,Indiranagar,Bangalore,https://paytm.com/careers,Pending,6,6-10 LPA,careers@paytm.com,Data Analyst,Hybrid,3,02-01-2026,V1,No,Yes,No,No
